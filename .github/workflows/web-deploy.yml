@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     environment: gh-pages-deployment
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Set up wasm pack
       run: curl https://rustwasm.github.io/wasm-pack/installer/init.sh -sSf | sh
     - name: Build

@@ -13,7 +13,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Build
       run: cargo build --verbose --all-features
     - name: Run tests
@@ -26,7 +26,7 @@ jobs:
     - name: Package
       run: cargo package --all-features
     - name: Archive artifacts
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: cargo-artifacts
         path: target/package/*.crate
